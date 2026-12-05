@@ -59,6 +59,11 @@ AIへのお願い:
 > ⚠️ 公開サイトは Cloudflare Pages の Direct Upload 方式でデプロイされています。
 > GitHub連携が Cloudflare 側のエラーのため使えないので、**push だけでは公開サイトに反映されません**。更新時は再アップロードが必要です。
 
+## GitHubプロフィールとの連携
+
+- サイトのヘッダーと「Selected projects」は、[fedlic/fedlic](https://github.com/fedlic/fedlic) の公開素材・READMEを取得して表示します。GitHubに反映された更新はキャッシュ更新後にWeb側でも表示されます。取得できない場合は、公開時点の作品リンクを表示します。
+- `profile.yaml` やサイト自体の構成を変えた場合は、引き続き再ビルドとCloudflare Pagesへの再デプロイが必要です。
+
 ## 連絡先
 
 正本は `profile.yaml` の `services.contact` です。主なもの:
