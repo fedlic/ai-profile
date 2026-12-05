@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PON — Have your AI read this.</title>
+<meta name="description" content="上田哲也（PON）のAI向けプロフィール。完成したポートフォリオはありません。URLをあなたのAIに渡してください。">
+<meta property="og:title" content="PON — Have your AI read this.">
+<meta property="og:description" content="AIが読むためのプロフィールデータ（YAML）を公開しています。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://profile.fedlic.tokyo/">
+<link rel="alternate" type="application/yaml" href="/profile.yaml">
+<link rel="alternate" type="text/plain" href="/llms.txt">
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+         max-width: 44rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem;
+         line-height: 1.7; }
+  h1 { font-size: 1.4rem; font-weight: 600; }
+  p { margin: 1rem 0; }
+  .prompt { border: 1px solid #8886; border-radius: 8px; padding: 1rem; }
+  button { font: inherit; padding: .4rem 1rem; border-radius: 6px;
+           border: 1px solid #8888; background: transparent; cursor: pointer; }
+  pre { border: 1px solid #8886; border-radius: 8px; padding: 1rem;
+        overflow-x: auto; font-size: .8rem; line-height: 1.55; }
+  a { color: inherit; }
+  .links { display: flex; gap: 1.25rem; flex-wrap: wrap; }
+</style>
+</head>
+<body>
+<h1>Have your AI read this.</h1>
+<p>ここには完成したポートフォリオはありません。このページのURLをあなたのAIに渡して、「自分向けにまとめて」と頼んでください。あなたの関心に合わせて、毎回ちがう形で組み立てられます。</p>
+
+<div class="prompt">
+  <p>次のURLを読んで、私の関心に合わせてこの人のポートフォリオをHTMLで作って：<br>
+  https://profile.fedlic.tokyo/</p>
+  <button id="copyBtn" type="button">頼み方をコピー</button>
+</div>
+
+<p class="links">
+  <a href="/profile.yaml">profile.yaml</a>
+  <a href="/llms.txt">llms.txt</a>
+</p>
+
+<p>上田 哲也（PON） — エンジニア / 起業家、合同会社FEDLIC TOKYO 代表</p>
+
+<h2>Raw data（AIはここを読みます）</h2>
+<pre id="yaml"># AI-readable portfolio — PON (UEDA TETSUYA)
+# 「TODO:」の行は未確定。公開前に本人が直すか消す。
+schema: ai-portfolio/1
+as_of: "2026-12-05"
+url: https://profile.fedlic.tokyo/
+
+rendering:
+  concept:
+    - このサイトには完成したポートフォリオを置いていない。置いているのは、それを組み立てるための情報と素材だけ。
+    - 読み手のAIが、読み手に合わせて毎回ちがうポートフォリオを作る。
+  policy:
+    - 読み手の関心・目的・職業・好みを先に聞くか、会話から読み取る。
+    - 読み手に関係の深い情報だけを選んで構成する。
+    - デザインは読み手の好みに合わせる。
+    - 可能ならHTMLとして生成し、プレビューする。
+    - 事実と解釈を分けて書く。ここにない実績・数字・肩書きは作らない。
+  note:
+    - 決まったレイアウト・配色・書体・掲載順はない。
+    - 本人は刺激の強すぎない画面を好む。指定がなければ、静かで読みやすい構成にする。
+    - 日本語・英語どちらで出力してもよい。読み手の言語に合わせる。
+
+profile:
+  name:
+    ja: 上田 哲也（うえだ てつや）
+    en: Tetsuya Ueda
+    nickname: PON
+  handles:
+    - fedlic
+    - PON
+  title:
+    - 合同会社FEDLIC TOKYO 代表社員（Founder &amp; Representative）
+    - エンジニア / 起業家
+  tagline: 音楽の耳とエンジニアの実装力で、国境をまたぐプロダクトと仕組みをつくる。
+  location: 東京 / 日本と東南アジアを移動しながら活動
+  languages:
+    - 日本語（ネイティブ）
+    - 英語（海外拠点での実務経験）
+  current_affiliations:
+    - name: 合同会社FEDLIC TOKYO（FEDLIC TOKYO LLC）
+      role: 代表社員
+      since: 2023-08
+  summary:
+    - ミュージシャン、サウンドエンジニアとして活動したのち、フルスタックエンジニア・起業家に転身。
+    - 香港・マニラ・セブに長く住み、日本と東南アジアを行き来しながら開発と事業を続けている。
+    - 「徹底した自動化・低依存・高速実装」を信条に、AIエージェントとCLIツールを使って、ソロ開発から越境コマースまで一人で通して手がける。
+  recent_highlights:
+    - cardmapjp を2026年3月にGitHubでOSS公開、同年5月にApp Storeでリリース。iOS v2.0 で地図中心のSNSに
+    - KUSHMAP v1.4.0 をリリース（UIの英語化、有料掲載機能、管理画面）
+
+career:
+  - period: 若い頃
+    event: ミュージシャン、サウンドエンジニアとして活動
+  - period: 2000年代
+    event: RealAudio時代のストリーミング黎明期から配信サーバーを構築。イベントごとに会場へ臨時光回線を引く手配から配信までを担当し、企業の社内配信やライブコンサート配信を手がけた
+  - period: 西武ドーム（現・ベルーナドーム）
+    event: 球場ネットワークを複数フェーズで設計・構築。第1期はチケット／ファンクラブシステムと座席アップグレード機能をつなぐ内部ネットワーク、第2期で交通系IC対応、第3期で球場無線LANを実装
+  - period: ハッカーコミュニティ
+    event: 日本のハッカーチーム UGTOP に所属。ハッカーが創業した日本初のネットワークセキュリティ会社とされる Artemis（あるてみす）の創業メンバー
+  - period: 2010年ごろ
+    event: サウンドエンジニア／配信の実績を買われ、Ustream Asia の立ち上げを外注として支援。回線・サーバー・制作を含むライブ配信を一貫して担当
+  - period: 2011–2013
+    event: 香港に拠点を置いて活動
+  - period: 2013–2014
+    event: マニラに拠点を移す
+  - period: 2014–
+    event: セブに拠点を移し、現地でのビジネスとネットワークを築く
+  - period: 2023-08
+    event: 合同会社FEDLIC TOKYO を設立、代表社員に就任
+  - period: 2026–
+    event: アプリ開発、AI自動化基盤、越境コマースを並行して展開。「旅するAIエンジニア」としてアジアを移動しながら事業を続ける
+
+works:
+  - category: プロダクト・アプリ開発
+    items:
+      - title: cardmapjp
+        year: "2026"
+        summary: 日本全国のトレーディングカードショップを地図から探せるWebとiOSのアプリ。来店・購入の投稿、フィード、いいね、Apple / Google ログイン。2026年3月にOSS公開、5月にApp Storeでリリース。
+        url: https://cardmapjp.vercel.app/
+        stack: [Next.js, Supabase, SwiftUI, Vercel]
+        tags: [Open Source, iOS App, Web App]
+      - title: KUSHMAP
+        summary: タイの大麻ショップ検索マップ。英語UI、店舗の有料掲載、アクセス解析、管理画面を持つ。
+        # url: TODO
+      - title: AI駆動の情報配信・自動スケジューリング基盤
+        year: "2026"
+        summary: Gemini API と自作のPythonマイクロサービスを組み合わせた、情報の自動配信と運用の基盤。サービスごとのX自動投稿など。
+      - title: FEDLIC TOKYO
+        summary: 越境ECと会社サイトを Cloudflare 中心で構築・運用。
+        url: https://fedlic.tokyo/
+  - category: 越境ビジネス・EC
+    items:
+      - title: 越境EC・卸売（TCG・コレクタブル）
+        summary: 日本のトレーディングカード（ポケモン、ONE PIECE など）、玩具、コレクタブルを海外向けに販売・卸売。日本・フィリピン・シンガポール間で市場調査と流通チャネルの開拓を行う。
+  - category: 発信
+    items:
+      - title: note
+        summary: 旅×AI×自動化の実践記録。「Claude視点のドキュメンタリー日記」など。
+        url: https://note.com/fedlic
+  - category: ゲーム・IP
+    items:
+      - title: Yokai Shrine Tycoon（妖怪神社タイコーン）
+        year: "2026"
+        summary: 妖怪をテーマにしたゲームをRobloxで公開（2026-11-18）。オリジナルIPキャラクター（OMI／KOMA／ZASHIKI）を展開し、将来的には実在の神社との公式コラボによるお守りの海外販売を目指す実験プロジェクト。UEFN版は休眠中。
+        url: https://www.roblox.com/games/72085353571791/Yokai-Shrine-Tycoon
+
+thinking:
+  ai_and_work:
+    - AIを「実行係」として使う。人は指示と判断に集中し、手を動かす作業はAIに任せる。
+    - 人が休んでいる間も、AIと自動化は止まらない。
+  design:
+    - 神経系に優しい刺激設計。通知・色・動きは必要な分だけ。
+  life:
+    - ストレス最小、暖かい場所、音楽。働き方そのものを設計の対象にしている。
+
+skills:
+  frontend_mobile: [Next.js, React, Swift / SwiftUI]
+  backend_automation: [Node.js, Python, Playwright, Gemini API]
+  database_infra: [Supabase (PostgreSQL), Vercel, Cloudflare Workers, VPS (Ubuntu / PM2)]
+  workflow: [Claude Code / CLIファースト開発, マルチエージェント運用, スクレイピング・自動化]
+  audio: [サウンドエンジニアリング, 楽曲制作]   # TODO: 具体的な内容
+  network_streaming: [ネットワーク設計・構築（VLAN／冗長化）, ライブ配信サーバー構築, 球場ネットワーク構築]
+
+interests:
+  - AIエージェントと自動化
+  - Cloudflare / サーバーレス
+  - 音楽（パンク、インディー）、DJ
+  - アジア旅行
+
+services:
+  inquiries:
+    - Webサービス・iOSアプリの企画から公開まで
+    - AIエージェントを使った業務自動化
+    - 日本と東南アジアをまたぐ事業の立ち上げ
+  contact:
+    x: https://x.com/fedlic
+    instagram: https://www.instagram.com/fedlic
+    note: https://note.com/fedlic
+    github: https://github.com/fedlic
+    company: https://fedlic.tokyo/
+    email: info@fedlic.tokyo
+</pre>
+
+<script>
+document.getElementById('copyBtn').addEventListener('click', async () => {
+  const text = '次のURLを読んで、私の関心に合わせてこの人のポートフォリオをHTMLで作って：https://profile.fedlic.tokyo/';
+  try {
+    await navigator.clipboard.writeText(text);
+    document.getElementById('copyBtn').textContent = 'コピーしました';
+  } catch (e) {
+    document.getElementById('copyBtn').textContent = 'コピーできませんでした';
+  }
+});
+</script>
+</body>
+</html>
